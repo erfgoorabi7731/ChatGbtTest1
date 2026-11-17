@@ -34,7 +34,9 @@ li {
 a {
     text-decoration: none;
 }
-
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+}
 button,
 input,
 textarea {
@@ -51,6 +53,11 @@ img {
     display: block;
 }
 
+ul{
+    padding: 0;
+    margin: 0;
+}
+
 .container {
     width: 1620px;
     margin: 0 auto;
@@ -63,7 +70,7 @@ img {
     padding: 15px 0;
 }
 
-.header .container {
+.header .top-bar .container {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -104,6 +111,7 @@ img {
 .header .top-bar .search-bar button {
     position: absolute;
     top: 50%;
+    transform: translateY(-50%);
     left: 20px;
     color: #fff;
 }
@@ -113,15 +121,17 @@ img {
     height: 24px;
 }
 
-.header .top-bar .nav-log{
+.header .top-bar .nav-log {
     display: flex;
     align-items: center;
 }
-.header .top-bar .nav-log .nav-items{
+
+.header .top-bar .nav-log .nav-items {
     margin-right: 15px;
 
 }
-.header .top-bar .nav-log .nav-items .nav-link{
+
+.header .top-bar .nav-log .nav-items .nav-link {
     color: rgba(255, 255, 255, 0.84);
     font-size: 25px;
     font-weight: 700;
@@ -134,20 +144,143 @@ img {
     height: 55px;
     transition: all 0.3s;
 }
-.header .top-bar .nav-log .nav-items .nav-link.bg-white{
+
+.header .top-bar .nav-log .nav-items .nav-link.bg-white {
     background-color: #fff;
     color: rgba(0, 0, 0, 0.641);
 }
-.header .top-bar .nav-log .nav-items .nav-link:hover{
+
+.header .top-bar .nav-log .nav-items .nav-link:hover {
     background-color: #13529b;
     color: #fff;
-}   
+}
 
-.header .top-bar .apprance{
+.header .top-bar .apprance {
     color: #ffffffdd;
     cursor: pointer;
 }
-.header .top-bar .apprance svg{
+
+.header .top-bar .apprance svg {
     font-size: 28px;
     height: 28px;
+}
+.header .main-bar{
+    padding: 15px 0;
+}
+.header .main-bar .container{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.header .main-bar .aside{
+    width: 20%;
+}
+.header .main-bar .aside .title{
+    color: #fff;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    max-width: 200px;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+.header .main-bar .aside .title svg{
+    margin-right: 15px;
+    font-size: 30px;
+    height: 30px;
+}
+.header .main-bar .aside .nav .nav-items{
+    margin-bottom: 25px;
+} 
+.header .main-bar .aside .nav .nav-items:last-child{
+margin-bottom: 0;
+}
+.header .main-bar .aside .nav .nav-items .nav-link{
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 25px;
+    display: block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.header .main-bar .aside .nav .nav-items .nav-link:hover{
+      color: #fff;
+}
+.header .main-bar .aside .nav .nav-items .nav-link svg{
+    margin-right: 20px;
+    font-size: 21px;
+    height: 21px;
+}
+.header .main-bar .section{
+    width: 70%;
+    background-image: url("../img/image.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 70% 0;
+    padding: 50px 0;
+}
+.header .main-bar .section .title{
+    font-size: 50px;
+    color: #fff;
+    font-weight: 700;
+    max-width: 300px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+.header .main-bar .section .text{
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 300px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+.header .main-bar .section .subtitle{
+    font-size: 22px;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 25px;
+    display: block;
+}
+.header .main-bar .section .subtitle sup{
+    color: #dc0000;
+    font-size: 35px;
+}
+.header .main-bar .section .sell{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 45px;
+    background-color: #13529b;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.header .main-bar .section .sell:hover{
+    background-color: #fff;
+    color: rgba(0, 0, 0, 0.641);
+}
+
+.header .bottom-bar{
+    margin-top: 255px;
+}
+.header .bottom-bar .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header .bottom-bar .subtitle{
+    color: #fff;
+    font-weight: 700;
+    font-size: 22px;
+}
+.header .bottom-bar .more{
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+}
+.header .bottom-bar .more svg{
+    margin-left: 10px;
 }
