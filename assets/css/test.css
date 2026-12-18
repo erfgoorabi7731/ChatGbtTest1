@@ -1,0 +1,9 @@
+.product {
+    background-color: white;
+    color: black;
+}
+
+.active {
+    background-color: green;
+    color: white;
+}
