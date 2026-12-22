@@ -1,25 +1,59 @@
-
-
-
-
-let price = 200;
-
-
-let count = 3;
-
-let total = price * count;
-
-if (total > 500) {
-    total -= 100;
+function calculate() {
+    let a = 10;
+    let b = 20;
+    return a + b;
 }
 
-console.log(total);
+let result = calculate();
+console.log(result);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
     
-
 
 
 

@@ -1,3 +1,5 @@
+
+
 const zero = document.getElementById("0");
 const one = document.getElementById("1");
 const two = document.getElementById("2");
@@ -14,6 +16,9 @@ const add = document.getElementById("+");
 const minus = document.getElementById("-");
 const divison = document.getElementById("/");
 const multy = document.getElementById("*");
+const result = document.getElementById("=");
+
+
 
 const input = document.getElementById("input");
 const clear = document.getElementById("clear");
@@ -39,6 +44,7 @@ zero.addEventListener("click", function () {
 });
 
 one.addEventListener("click", function () {
+
 
     input.value += 1;
 
@@ -155,42 +161,66 @@ add.addEventListener("click", function (e) {
     operator = "+"
     input.value = "";
 
-
-    if(answer !== null){
+    if(firstNumber===null){
         firstNumber = answer;
+    };
+
+    if(seccondNumber !== null){
+        firstNumber = Number(firstNumber) + Number(seccondNumber);
     }
-    console.log(answer , firstNumber);
+
+    seccondNumber = null;
 
 });
 
 minus.addEventListener("click", function (e) {
     e.preventDefault();
 
-    input.value = ""
-    operator = "-"
-    if(answer !== null){
+    input.value = "";
+    operator = "-";
+
+    if(firstNumber===null){
         firstNumber = answer;
+    };
+
+    if(seccondNumber !== null){
+        firstNumber = Number(firstNumber) - Number(seccondNumber);
     }
+
+    seccondNumber = null;
 });
 
 divison.addEventListener("click", function (e) {
         e.preventDefault();
 
-    input.value = ""
-    operator = "/"
-    if(answer !== null){
+    input.value = "";
+    operator = "/";
+    if(firstNumber===null){
         firstNumber = answer;
+    };
+
+    if(seccondNumber !== null){
+        firstNumber = Number(firstNumber) / Number(seccondNumber);
     }
+
+    seccondNumber = null;
 });
 
 multy.addEventListener("click", function (e) {
         e.preventDefault();
 
-    input.value = ""
-    operator = "multy"
-    if(answer !== null){
+    input.value = "";
+    operator = "*";
+
+    if(firstNumber===null){
         firstNumber = answer;
+    };
+
+    if(seccondNumber !== null){
+        firstNumber = Number(firstNumber) * Number(seccondNumber);
     }
+
+    seccondNumber = null;
 });
 
 
@@ -227,6 +257,33 @@ document.addEventListener("keydown", function (event) {
 })
 
 
+result.addEventListener("click" , function(e){
+            e.preventDefault();
+
+        if (operator === "+") {
+            answer = Number(firstNumber) + Number(seccondNumber);
+            input.value = answer;
+        }
+        else if (operator === "-") {
+            answer = Number(firstNumber) - Number(seccondNumber);
+            input.value = answer;
+        }
+        else if (operator === "/") {
+            answer = Number(firstNumber) / Number(seccondNumber);
+            input.value = answer;
+        }
+        else if (operator === "*") {
+            answer = Number(firstNumber) * Number(seccondNumber);
+            input.value = answer;
+        }
+
+        firstNumber = null;
+        seccondNumber = null;
+        operator = null;
+})
+
+
+
 clear.addEventListener("click", function () {
 
     firstNumber = null;
@@ -236,6 +293,311 @@ clear.addEventListener("click", function () {
     answer = null;
 
 })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// const zero = document.getElementById("0"); دومین بکاپ
+// const one = document.getElementById("1");
+// const two = document.getElementById("2");
+// const three = document.getElementById("3");
+// const four = document.getElementById("4");
+// const five = document.getElementById("5");
+// const six = document.getElementById("6");
+// const seven = document.getElementById("7");
+// const eight = document.getElementById("8");
+// const nine = document.getElementById("9");
+
+
+// const add = document.getElementById("+");
+// const minus = document.getElementById("-");
+// const divison = document.getElementById("/");
+// const multy = document.getElementById("*");
+// const result = document.getElementById("=");
+
+
+
+// const input = document.getElementById("input");
+// const clear = document.getElementById("clear");
+
+
+
+// let firstNumber = null;
+// let seccondNumber = null;
+// let operator = null;
+// let answer = null;
+
+
+// zero.addEventListener("click", function () {
+
+//     input.value += 0;
+
+//     if (operator === null) {
+//         firstNumber = input.value;  
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// one.addEventListener("click", function () {
+
+
+//     input.value += 1;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// two.addEventListener("click", function () {
+
+//     input.value += 2;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// three.addEventListener("click", function () {
+
+//     input.value += 3;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// four.addEventListener("click", function () {
+
+//     input.value += 4;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// five.addEventListener("click", function () {
+
+//     input.value += 5;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// six.addEventListener("click", function () {
+
+//     input.value += 6;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// seven.addEventListener("click", function () {
+
+//     input.value += 7;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// eight.addEventListener("click", function () {
+
+//     input.value += 8;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+// nine.addEventListener("click", function () {
+
+//     input.value += 9;
+
+//     if (operator === null) {
+//         firstNumber = input.value;
+//     }
+//     else {
+//         seccondNumber = input.value;
+//     }
+// });
+
+
+
+
+// add.addEventListener("click", function (e) {
+//     console.log(answer , firstNumber);
+//     e.preventDefault();
+//     operator = "+"
+//     input.value = "";
+
+//     if(firstNumber===null){
+//         firstNumber = answer;
+//     }
+
+
+// });
+
+// minus.addEventListener("click", function (e) {
+//     e.preventDefault();
+
+//     input.value = "";
+//     operator = "-";
+
+//     if(firstNumber===null){
+//         firstNumber = answer;
+//     }
+// });
+
+// divison.addEventListener("click", function (e) {
+//         e.preventDefault();
+
+//     input.value = "";
+//     operator = "/";
+//     if(firstNumber===null){
+//         firstNumber = answer;
+//     }
+// });
+
+// multy.addEventListener("click", function (e) {
+//         e.preventDefault();
+
+//     input.value = "";
+//     operator = "multy";
+//     if(firstNumber===null){
+//         firstNumber = answer;
+//     }
+// });
+
+
+// document.addEventListener("keydown", function (event) {
+//     if (event.key === "Enter") {
+
+//         event.preventDefault();
+
+//         if (operator === "+") {
+//             answer = Number(firstNumber) + Number(seccondNumber);
+//             input.value = answer;
+//         }
+//         else if (operator === "-") {
+//             answer = Number(firstNumber) - Number(seccondNumber);
+//             input.value = answer;
+//         }
+//         else if (operator === "/") {
+//             answer = Number(firstNumber) / Number(seccondNumber);
+//             input.value = answer;
+//         }
+//         else if (operator === "*") {
+//             answer = Number(firstNumber) * Number(seccondNumber);
+//             input.value = answer;
+//         }
+//         console.log("f:" ,firstNumber , "s:" , seccondNumber , "o:" , operator , "ans: " , answer);
+
+//         firstNumber = null;
+//         seccondNumber = null;
+//         operator = null;
+
+//         console.log("f:" ,firstNumber , "s:" , seccondNumber , "o:" , operator , "ans: " , answer);
+
+//     }
+// })
+
+
+// result.addEventListener("click" , function(e){
+//             e.preventDefault();
+
+//         if (operator === "+") {
+//             answer = Number(firstNumber) + Number(seccondNumber);
+//             input.value = answer;
+//         }
+//         else if (operator === "-") {
+//             answer = Number(firstNumber) - Number(seccondNumber);
+//             input.value = answer;
+//         }
+//         else if (operator === "/") {
+//             answer = Number(firstNumber) / Number(seccondNumber);
+//             input.value = answer;
+//         }
+//         else if (operator === "*") {
+//             answer = Number(firstNumber) * Number(seccondNumber);
+//             input.value = answer;
+//         }
+
+//         firstNumber = null;
+//         seccondNumber = null;
+//         operator = null;
+// })
+
+
+
+// clear.addEventListener("click", function () {
+
+//     firstNumber = null;
+//     seccondNumber = null;
+//     operator = null;
+//     input.value = "";
+//     answer = null;
+
+// })
 
 
 

@@ -130,6 +130,10 @@ button[data-key="*"] {
     grid-row: 4/5;
     grid-column: 3/4;
 }
+button[data-key = "="]{
+    grid-row: 5/6;
+    grid-column: 1/5 ;
+}
 
 @media (min-width : 600px){
     .keys {
